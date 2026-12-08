@@ -1,63 +1,86 @@
-
-![My project-1(2)](https://github.com/1n8adev/1n8adev/blob/main/SCR-20240110-twuf.png?raw=true)
-
-[![About Me Badge](https://img.shields.io/badge/-about.me-white?style=for-the-badge&logo=about.me&logoColor=00a98f)](https://github.com/1n8adev) <!--[![Read the Docs Badge](https://img.shields.io/badge/-read_the_docs-white?style=for-the-badge&logo=read-the-docs&logoColor=8ca1af)](https://readthedocs.org/profiles/bilardi/) --> <!--[![Resume Badge](https://img.shields.io/badge/-resume-white?style=for-the-badge&logo=google-scholar&logoColor=ff7102)](https://drive.google.com/file/d/1fXsAROMzKAaDZfIUq5k3BYXqfPAWU0YT/view?usp=sharing) --> [![Stackoverflow Badge](https://img.shields.io/badge/-stackoverflow-white?style=for-the-badge&logo=stack-overflow&logoColor=FE7A16)]([https://stackoverflow.com/users/23178926/suresh])
-
-With more than ten years of professional experience as a full-stack developer, I have successfully led projects from their initial concept to final completion. My role often extends beyond development; I have significantly enhanced and scaled up numerous legacy applications.
-
-My deep-rooted passion for programming is complemented by my expertise in designing robust architectural solutions and implementing them efficiently in cloud-based environments.
-
-I have a versatile project portfolio that covers a wide range of business sectors, including B2B, Healthcare, Marketplace, On-Demand Services, CRM, and more
-
-
-### Languages
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript)
+ 
+![Banner](https://github.com/1n8adev/1n8adev/blob/main/SCR-20240110-twuf.png?raw=true)
+ 
+# Hi, I'm Inbasekaran M 👋
+ 
+**AI Engineer & Technical Lead** · Hyderabad, India
+ 
+[![GitHub Badge](https://img.shields.io/badge/-github-white?style=for-the-badge&logo=github&logoColor=181717)](https://github.com/1n8adev)
+<!-- Add your LinkedIn URL and uncomment:
+[![LinkedIn Badge](https://img.shields.io/badge/-linkedin-white?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/YOUR-ID)
+-->
+ 
+I build production AI systems: **RAG pipelines, multi-agent workflows and LLM applications** that solve real business problems, not just demos.
+ 
+I have 14+ years in software engineering. I started as a PHP developer, moved to full-stack JavaScript (Node.js, React), and for the last 3.5+ years I have been designing and shipping GenAI and agentic systems. I lead cross-functional teams, own architecture end to end, and stay hands-on in the code.
+ 
+### 🧠 What I work on
+ 
+- **Agentic systems:** multi-agent workflows with LangGraph: supervisor and sub-graph patterns, tool calling, MCP servers, human-in-the-loop approvals and checkpointed long-running runs
+- **RAG and search:** ingestion pipelines (PDF, scanned docs, OCR), chunking strategies, hybrid search (BM25 + vectors with RRF), cross-encoder reranking, metadata filtering and citations
+- **LLM quality and safety:** golden-set evaluations in CI, faithfulness and retrieval metrics, guardrails, prompt-injection defense, structured outputs with validation
+- **Production engineering:** FastAPI services with streaming (SSE), async job patterns, caching, cost and latency optimisation, observability with LangSmith
+- **Cloud and DevOps:** AWS (ECS Fargate, Lambda, SQS, S3, Textract), Docker, Kubernetes, CI/CD with GitHub Actions and AWS CodeBuild
+ 
+### 🚀 Highlights
+ 
+- Architected and built a **production RAG assistant** for a US sports platform: 3,000+ documents plus live stats data, with a classifier routing between SQL (schema RAG), hybrid search and a refusal path
+- Built **multi-agent workflows for US freight brokerage**: quote handling, carrier matching and maker-checker approvals, with prices enforced by deterministic tools, not the LLM
+- Founder of **Sensoit**: fleet software and AI voice agents; building **GuardFlow**, an AI-agent compliance and observability platform
+ 
+### 🛠️ Tech stack
+ 
+**AI / LLM**
+ 
 ![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
+![LangGraph](https://img.shields.io/badge/-LangGraph-000?&logo=langchain)
+![LangChain](https://img.shields.io/badge/-LangChain-000?&logo=langchain)
+![LangSmith](https://img.shields.io/badge/-LangSmith-000?&logo=langchain)
+![OpenAI](https://img.shields.io/badge/-OpenAI-000?&logo=openai)
+![Anthropic](https://img.shields.io/badge/-Claude-000?&logo=anthropic)
+![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-000?&logo=huggingface)
+![FastAPI](https://img.shields.io/badge/-FastAPI-000?&logo=fastapi)
+![pgvector](https://img.shields.io/badge/-pgvector-000?&logo=postgresql)
+![MCP](https://img.shields.io/badge/-MCP-000)
+ 
+**Languages**
+ 
+![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
+![TypeScript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript)
+![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
 ![PHP](https://img.shields.io/badge/-PHP-000?&logo=PHP)
-![HTML AND CSS](https://img.shields.io/badge/-HTML%20and%20CSS-000?&logo=HTML5)
-![Solidity](https://img.shields.io/badge/-Solidity-000?&logo=Solidity)
-![Go](https://img.shields.io/badge/-go-000?&logo=go)
-
-### Technologies
+ 
+**Full-stack**
+ 
 ![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=node.js)
+![Express.js](https://img.shields.io/badge/-Express.js-000?&logo=express)
 ![React](https://img.shields.io/badge/-React-000?&logo=React)
 ![React Native](https://img.shields.io/badge/-React%20Native-000?&logo=React)
-![Express.Js](https://img.shields.io/badge/-Express.Js-000)
-![NestJS](https://img.shields.io/badge/-NestJS-000?&logo=NestJS)
-![Next.js](https://img.shields.io/badge/-Next.js-000?&logo=Next.js)
-![Web3.js](https://img.shields.io/badge/-Web3.js-000?&logo=web3.js)
-![Graphql](https://img.shields.io/badge/-Graphql-000?&logo=Graphql)
 ![Redux](https://img.shields.io/badge/-Redux-000?&logo=Redux)
-![Chart.js](https://img.shields.io/badge/-Chart.js-000?&logo=Chart.js)
-![Blockhain](https://img.shields.io/badge/-Blockhain-000?&logo=blockhain)
-![Ethereum](https://img.shields.io/badge/-ethereum-000?&logo=ethereum)
-![django](https://img.shields.io/badge/-django-000?&logo=django)
-![flask](https://img.shields.io/badge/-flask-000?&logo=flask)
-![flask](https://img.shields.io/badge/-Gin-000?&logo=Gin)
-
-
+![GraphQL](https://img.shields.io/badge/-GraphQL-000?&logo=Graphql)
+ 
+**Data**
+ 
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?&logo=postgresql)
 ![MySQL](https://img.shields.io/badge/-MySQL-000?&logo=MySQL)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=MongoDB)
-![postgresql](https://img.shields.io/badge/-postgresql-000?&logo=postgresql)
-![influxdb](https://img.shields.io/badge/-influxdb-000?&logo=influxdb)
-![dynamodb](https://img.shields.io/badge/-dynamodb-000?&logo=dynamodb)
-
-![Git](https://img.shields.io/badge/-Git-000?&logo=Git)
-![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=GitHub)
-![GitLab](https://img.shields.io/badge/-GitLab-000?&logo=GitLab)
-![Bitbucket](https://img.shields.io/badge/-Bitbucket-000?&logo=Bitbucket)
-
+![DynamoDB](https://img.shields.io/badge/-DynamoDB-000?&logo=amazondynamodb)
+![Redis](https://img.shields.io/badge/-Redis-000?&logo=Redis)
+ 
+**Cloud and DevOps**
+ 
 ![AWS](https://img.shields.io/badge/-AWS-000?&logo=Amazon-AWS&logoColor=F90)
 ![Docker](https://img.shields.io/badge/-Docker-000?&logo=Docker)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-000?&logo=Kubernetes)
-![Redis](https://img.shields.io/badge/-Redis-000?&logo=Redis)
-![CI/CD](https://img.shields.io/badge/-CICD-000?&logo=cicd)
-
-
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-000?&logo=githubactions)
+![Git](https://img.shields.io/badge/-Git-000?&logo=Git)
 ![Jira](https://img.shields.io/badge/-Jira-000?&logo=Jira)
-![RALLY](https://img.shields.io/badge/-RALLY-000?&logo=rally)
-
-
-![Suresh's GitHub stats](https://github-readme-stats.vercel.app/api?username=1n8adev&show_icons=true&theme=merko)
+ 
+### 📊 GitHub stats
+ 
+![Inbasekaran's GitHub stats](https://github-readme-stats.vercel.app/api?username=1n8adev&show_icons=true&theme=merko)
+ 
+---
+ 
+💬 Open to **AI Engineer / AI Tech Lead** roles · Ask me about RAG, agents, evals or taking AI from prototype to production.
+ 
