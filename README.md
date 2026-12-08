@@ -1,6 +1,5 @@
  
-![Banner](https://github.com/1n8adev/1n8adev/blob/main/SCR-20240110-twuf.png?raw=true)
- 
+
 # Hi, I'm Inbasekaran M 👋
  
 **AI Engineer & Technical Lead** · Hyderabad, India
